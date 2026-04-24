@@ -1,0 +1,10 @@
+temp_docs/
+__pycache__/
+*.docx
+!ilovepdf_merged.docx
+!Question from 2,3,4,5,6.docx
+.venv/
+.streamlit/
+output/
+input/
+*.pyc
